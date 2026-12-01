@@ -1,0 +1,2 @@
+RARUS CABELEIREIROS — SITE BASE
+Abra index.html no navegador após extrair o ZIP. Para Vercel, use a pasta como raiz de um projeto estático, sem comando de build. Fotos fornecidas pelo usuário; confirme autorização para publicação. Telefone e endereço fornecidos pelo usuário. O mapa e fontes externas precisam de internet. Não foram incluídas avaliações ou serviços específicos sem dados confirmados. O botão de contato usa ligação, não WhatsApp.
